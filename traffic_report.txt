@@ -1,0 +1,40 @@
+
+WEB TRAFFIC ANALYTICS REPORT
+============================
+
+Total Page Views: 16
+Unique Visitors: 6
+Total Sessions: 6
+
+Average Session Duration:
+103.33 seconds
+
+Most Viewed Page:
+Home
+
+PAGE VIEW ANALYSIS:
+page
+Home        6
+Products    3
+Pricing     2
+Contact     2
+Blog        2
+About Us    1
+
+DROP-OFF POINTS:
+page
+Pricing    2
+Contact    2
+Blog       2
+
+USER JOURNEY:
+Home -> Products       3
+Products -> Pricing    1
+Home -> About Us       1
+About Us -> Contact    1
+Products -> Blog       1
+Home -> Pricing        1
+Products -> Contact    1
+Home -> Blog           1
+
+Analysis completed successfully!
